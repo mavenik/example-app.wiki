@@ -89,7 +89,7 @@ Sign up with Github at https://github.com
 ![](https://github.com/mavenik/example-app/assets/717284/f8136468-8186-468b-aa47-971116bde03e)
 
 
-## Initialize your local code and push your first commit
+## Initialize your local code with git
 1. `cd example-app`
 2. `git init`
 3. `git config user.name <your name E.g. Nikhil Lanjewar>`
