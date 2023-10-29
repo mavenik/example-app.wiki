@@ -1,1 +1,1 @@
-Welcome to the example-app wiki!
+Web development with PHP and Laravel
