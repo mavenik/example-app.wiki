@@ -1,1 +1,0 @@
-Web development with PHP and Laravel
