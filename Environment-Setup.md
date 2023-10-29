@@ -1,12 +1,17 @@
-## Operating System (required to run everything)
+## Operating System
+*Required to run everything*
+
 Linux or macOS. Windows users can use Ubuntu via [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
-## Docker Desktop setup (required to run Laravel components)
+## Docker Desktop setup
+*Required to run Laravel components*
 
 1. [macOS](https://docs.docker.com/desktop/install/mac-install/)
 2. [Ubuntu/Debian](https://computingforgeeks.com/how-to-install-docker-on-ubuntu/?expand_article=1)
 
-## Laravel Setup (required to learn this course)
+## Laravel Setup
+*Required to learn this course*
+
 Execute the following on your Linux/MacOS terminal. [Official Laravel doc for reference](https://laravel.com/docs/10.x/installation#getting-started-on-linux) (do not scroll once the page is loaded)
 
 1. `docker context use default`
@@ -16,7 +21,9 @@ Execute the following on your Linux/MacOS terminal. [Official Laravel doc for re
 
 **Note** - DO NOT setup php, composer, artisan, apache2, mysql, etc separately. It is all included in your *sail* setup already.
 
-## Git setup (required for code versioning)
+## Git setup
+*Required for code versioning*
+
 1. Check if Git is installed
 
     `which git`
@@ -31,7 +38,8 @@ Execute the following on your Linux/MacOS terminal. [Official Laravel doc for re
     
     `brew install git`
 
-## Code editors (required for writing code)
+## Code editors
+*Required for writing code*
 
 ### Vim
 1. Check if Vim is installed
@@ -55,10 +63,14 @@ Execute the following on your Linux/MacOS terminal. [Official Laravel doc for re
 2. [Using VSCode with WSL](https://code.visualstudio.com/docs/remote/wsl)
 3. [VSCode tutorial for beginners](https://www.youtube.com/watch?v=B-s71n0dHUk)
 
-## Github profile (required for hosting code repositories)
+## Github profile
+*Required for hosting code repositories*
+
 Sign up with Github at https://github.com
 
-## Setup SSH authentication for Github (required to securely push commits)
+## Setup SSH authentication for Github
+*Required to securely push commits*
+
 1. [Generate SSH key](https://docs.github.com/en/github-ae@latest/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 2. [Add SSH key to Github account](https://docs.github.com/en/github-ae@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
