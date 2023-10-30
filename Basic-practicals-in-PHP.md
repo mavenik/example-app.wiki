@@ -57,6 +57,6 @@ One commit each for the following programs (total 5 commits)
     `git add practicals/helloworld.php`
 6. Commit changes
 
-    `git commit -a -m 'Add hello world code``
+    `git commit -a -m 'Add hello world code'`
 7. Push changes
     `git push origin main`
