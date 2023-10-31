@@ -32,7 +32,10 @@
 
 ### Hello World example
 1. Update or generate readable and maintainable code via ChatGPT to print "Hello, World!" in PHP. Add appropriate code comments to explain what each line does. Update variables to have self-descriptive names.
-2. Update and save into existing code file itself E.g. `practicals/helloworld.php`
+
+![](https://github.com/mavenik/example-app/assets/717284/f1aefe62-d580-4e07-a937-f1ad8c5088b2)
+
+2. Update and save into existing code file itself E.g. `practicals/helloworld.php`. DO NOT create a new file.
 3. Execute PHP script
 
     `./vendor/bin/sail php practicals/helloworld.php`
