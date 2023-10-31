@@ -19,6 +19,17 @@ Execute the following on your Linux/MacOS terminal. [Official Laravel doc for re
 3. `cd example-app`
 4. `./vendor/bin/sail up`
 
+**Bonus step** - Add a bash alias so that you can run sail with `sail` instead of `./vendor/bin/sail`
+
+1. Open `~/.bashrc` and add this line to it
+
+    `alias sail='[ -f sail ] && sh sail || sh vendor/bin/sail'`
+2. Save file
+3. Start a fresh terminal to check if this works
+
+        cd example-app
+        sail up
+
 **Note** - DO NOT setup php, composer, artisan, apache2, mysql, etc separately. It is all included in your *sail* setup already.
 
 ## Git setup
