@@ -22,12 +22,13 @@
 ### Prerequisites
 1. [Environment Setup](https://github.com/mavenik/example-app/wiki/Environment-Setup) :white_check_mark: 
 2. [Basic Practicals in PHP](https://github.com/mavenik/example-app/wiki/Basic-practicals-in-PHP) :white_check_mark: 
-3. Laravel app running in Ubuntu/macOS terminal (NOT on Windows Command Prompt or Poweshell) :white_check_mark: 
+3. [Readability and Maintainability](https://github.com/mavenik/example-app/wiki/Readability-and-Maintainability) :white_check_mark: 
+4. Laravel app running in Ubuntu/macOS terminal (NOT on Windows Command Prompt or Poweshell) :white_check_mark: 
 
         cd example-app
         ./vendor/bin/sail up
 
-4. Open another terminal / Ubuntu app (for WSL users)
+5. Open another terminal / Ubuntu app (for WSL users)
 
     `cd example-app`
 
