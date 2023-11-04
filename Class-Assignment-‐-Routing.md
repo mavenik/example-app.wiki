@@ -16,8 +16,9 @@ Create routes and ensure that tests pass
 1. Generate an example feature test `BaiganTest`
 
      `./vendor/bin/sail artisan make:test BaiganTest`
+2. Open the test case in a code editor
 
-
+    `vim tests/Feature/BaiganTest.php`
 ### Reading reference
 1. https://laravel.com/docs/10.x/routing
 
