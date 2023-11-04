@@ -13,8 +13,8 @@ Write tests to assert following routes exist
 Create routes and ensure that tests pass
 
 ### Reading reference
-https://laravel.com/docs/10.x/routing
+1. https://laravel.com/docs/10.x/routing
 
-https://laravel.com/docs/10.x/http-tests
+2. https://laravel.com/docs/10.x/http-tests
 
-https://laravel.com/docs/10.x/blade
+3. https://laravel.com/docs/10.x/blade
