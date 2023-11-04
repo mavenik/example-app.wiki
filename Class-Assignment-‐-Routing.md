@@ -19,6 +19,10 @@ Create routes and ensure that tests pass
 2. Open the test case in a code editor
 
     `vim tests/Feature/BaiganTest.php`
+3. Update example function with URL `/veggies/baigan`. Save file.
+4. Execute test as
+    `./vendor/bin/sail artisan test --filter BaiganTest`
+
 ### Reading reference
 1. https://laravel.com/docs/10.x/routing
 
