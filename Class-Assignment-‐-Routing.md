@@ -122,6 +122,7 @@ class BaiganTest extends TestCase
 }
 ?>
 ````
+8. Create a new view at `resources/views/veggies.blade.php`
 
 ### Reading reference
 1. https://laravel.com/docs/10.x/routing
