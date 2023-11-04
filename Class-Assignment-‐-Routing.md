@@ -14,3 +14,5 @@ Create routes and ensure that tests pass
 
 ### Reading reference
 https://laravel.com/docs/10.x/routing
+https://laravel.com/docs/10.x/http-tests
+https://laravel.com/docs/10.x/blade
