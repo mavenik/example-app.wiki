@@ -12,6 +12,12 @@ Write tests to assert following routes exist
 
 Create routes and ensure that tests pass
 
+### Common Steps
+1. Generate an example feature test `BaiganTest`
+
+     `./vendor/bin/sail artisan make:test BaiganTest`
+
+
 ### Reading reference
 1. https://laravel.com/docs/10.x/routing
 
