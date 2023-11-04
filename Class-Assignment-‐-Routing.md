@@ -22,6 +22,7 @@ Create routes and ensure that tests pass
 3. Update example function with URL `/veggies/baigan`. Save file.
 4. Execute test as
     `./vendor/bin/sail artisan test --filter BaiganTest`
+5. Open `routes/web.php`
 
 ### Reading reference
 1. https://laravel.com/docs/10.x/routing
