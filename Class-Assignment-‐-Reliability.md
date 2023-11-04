@@ -25,20 +25,20 @@ To ensure code reliability by writing tests
 ### List of test cases
 | Class -> Function | Test case | Assertion |
 | ----------------- | --------- | ---------------- |
-| Practical::add | testAddAcceptsFloat | 1.5 + 3.5 equals 5.0 |
-| Practical::add | testAddAcceptsFloatInteger | 1.5 + 2 equals 3.5 |
-| Practical::add | testAddAcceptsIntegerString | "1" + "2" equals 3 |
-| Practical::add | testAddAcceptsFloatString | "1.4" + "3.14" equals 5.54 |
-| Practical::add | testAddRejectsAlphabetString | Expect `InvalidArgumentException` when "abc" + "xyz" |
-| Practical::add | testAddRejectsAlphanumericString | Expect `InvalidArgumentException` when "a1" + 1 |
-| Practical::generateFibonacciSequence | testFibonacciAcceptsInteger | Argument 4 returns [0, 1, 1, 2] |
-| Practical::generateFibonacciSequence | testFibonacciRejectsIntegerString | Expect `InvalidArgumentException` when argument is "4" |
-| Practical::generateFibonacciSequence | testFibonacciRejectsAlphabetString | Expect `InvalidArgumentException` when argument is "abc" |
-| Practical::generateFibonacciSequence | testFibonacciRejectsFloat | Expect `InvalidArgumentException` when argument is 3.5 |
-| Song::setTempo | testSetTempo | Perform setTempo(60). Assert getTempo() equals 60. |
-| Song::setTempo | testSetTempoAcceptsIntegerString | Perform setTempo("60"). Assert getTempo() equals 60. |
-| Song::setTempo | testSetTempoRejectsAlphabetString | Expect `InvalidArgumentException` when setTempo("60 BPM") |
-| Song::setTempo | testSetTempoRejectsFloat | Expect `InvalidArgumentException` when setTempo(60.5) |
+| Practical::add | testAddAcceptsFloat | `1.5` + `3.5` equals `5.0` |
+| Practical::add | testAddAcceptsFloatInteger | `1.5` + `2` equals `3.5` |
+| Practical::add | testAddAcceptsIntegerString | `"1"` + `"2"` equals `3` |
+| Practical::add | testAddAcceptsFloatString | `"1.4"` + `"3.14"` equals `5.54` |
+| Practical::add | testAddRejectsAlphabetString | Expect `InvalidArgumentException` when `"abc"` + `"xyz"` |
+| Practical::add | testAddRejectsAlphanumericString | Expect `InvalidArgumentException` when `"a1"` + `1` |
+| Practical::generateFibonacciSequence | testFibonacciAcceptsInteger | Argument `4` returns `[0, 1, 1, 2]` |
+| Practical::generateFibonacciSequence | testFibonacciRejectsIntegerString | Expect `InvalidArgumentException` when argument is `"4"` |
+| Practical::generateFibonacciSequence | testFibonacciRejectsAlphabetString | Expect `InvalidArgumentException` when argument is `"abc"` |
+| Practical::generateFibonacciSequence | testFibonacciRejectsFloat | Expect `InvalidArgumentException` when argument is `3.5` |
+| Song::setTempo | testSetTempo | Perform `setTempo(60)`. Assert `getTempo()` equals `60`. |
+| Song::setTempo | testSetTempoAcceptsIntegerString | Perform `setTempo("60")`. Assert `getTempo()` equals `60`. |
+| Song::setTempo | testSetTempoRejectsAlphabetString | Expect `InvalidArgumentException` when `setTempo("60 BPM")` |
+| Song::setTempo | testSetTempoRejectsFloat | Expect `InvalidArgumentException` when `setTempo(60.5)` |
 
 ### Reference link
 [PHPUnit Assertions](https://docs.phpunit.de/en/9.6/assertions.html)
