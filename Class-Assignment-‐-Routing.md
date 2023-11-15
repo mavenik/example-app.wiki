@@ -122,7 +122,17 @@ class BaiganTest extends TestCase
 }
 ?>
 ````
-8. Create a new view at `resources/views/veggies.blade.php`
+8. Execute tests with `./vendor/bin/sail artisan test --filter BaiganTest`. Pass tests by making relevant changes to `routes/web.php`
+9. Create a new view at `resources/views/veggies.blade.php`
+10. Add relevant HTML code. Make all tests pass.
+11. Commit changes with
+
+````
+git add .
+git commit -a -m 'Add routes for veggies'
+````
+
+12. Push changes with `git push origin main`
 
 ### Reading reference
 1. https://laravel.com/docs/10.x/routing
