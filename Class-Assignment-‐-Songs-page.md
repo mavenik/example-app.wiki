@@ -131,3 +131,7 @@ Route::get('/songs', function () {
         git add .
         git commit -a -m 'Render songs from Song objects'
         git push origin main
+
+### Reference links
+1. [Displaying dynamic data with Blade](https://laravel.com/docs/10.x/blade#displaying-data)
+2. [Using Loops to display an array of objects](https://laravel.com/docs/10.x/blade#loops)
