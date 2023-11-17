@@ -50,6 +50,11 @@
         namespace Practicals;
 
 8. Save `Song.php`
+9. Commit and push your changes
+
+        git add .
+        git commit -a -m 'Add Practicals namespace as per PSR4 guidelines'
+        git push origin main
 
 ### Reference Links
 1. [PSR Standards](https://www.php-fig.org/psr/)
