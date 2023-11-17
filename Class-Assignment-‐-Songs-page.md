@@ -76,7 +76,58 @@ Route::get('/songs', function () {
 10. Access this variable on the view `resrouces/views/songs.blade.php` as
 
 ````php
-<div>
-Title: {{ $song -> getTitle() }}
-</div>
+<table>
+<tr>
+<th>Title</th>
+<th>Artist</th>
+</tr>
+<tr>
+<td>{{ $song->getTitle() }}</td>
+<td>{{ $song->getArtist() }}</td>
+</tr>
+</table>
 ````
+
+11. Update route to pass multiple songs to the view
+
+````php
+Route::get('/songs', function () {
+  $song1 = new Song();
+  $song1->setTitle("Stan");
+  $song1->setArtist("Eminem");
+
+  $song2 = new Song();
+  $song2->setTitle("Nothing Else Matters");
+  $song2->setArtist("Metallica");
+
+  $song3 = new Song();
+  $song3->setTitle("With You");
+  $song3->setArtist("A P Dhillon");
+
+  return view('songs', [ 'songs' => [ $song1, $song2, $song3 ] ]); 
+});
+````
+
+12. Update Blade view to loop over `songs` array
+
+````php
+<table>
+<tr>
+<th>Title</th>
+<th>Artist</th>
+</tr>
+@foreach ($songs as $song)
+<tr>
+<td>{{ $song->getTitle() }}</td>
+<td>{{ $song->getArtist() }}</td>
+</tr>
+@endforeach
+</table>
+````
+
+13. Check the page at `/songs`
+14. If everything is working, commit your changes and push your code
+
+        git add .
+        git commit -a -m 'Render songs from Song objects'
+        git push origin main
