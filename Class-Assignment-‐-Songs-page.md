@@ -56,3 +56,27 @@ Route::get('/songs', function () {
     return view('songs');
 });
 ````
+
+8. Use `Song` class in routes
+
+````php
+use Practicals/Song;
+````
+
+9. Update route to create song objects and pass them as:
+
+````php
+Route::get('/songs', function () {
+    $song = new Song();
+    $song->setTitle('With You');
+    return view('songs', [ 'song' => $song ]);
+});
+````
+
+10. Access this variable on the view `resrouces/views/songs.blade.php` as
+
+````php
+<div>
+Title: {{ $song -> getTitle() }}
+</div>
+````
