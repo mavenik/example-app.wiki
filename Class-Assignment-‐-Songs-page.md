@@ -48,7 +48,7 @@ Route::get('/songs', function () {
 });
 ````
 
-6. Create a new view at `resources/view/songs.blade.php`. Add basic HTML structure. Save the file.
+6. Create a new view at `resources/views/songs.blade.php`. Add basic HTML structure. Save the file.
 7. Update the route for `/songs`
 
 ````php
