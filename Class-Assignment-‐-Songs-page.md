@@ -60,7 +60,7 @@ Route::get('/songs', function () {
 8. Use `Song` class in routes
 
 ````php
-use Practicals/Song;
+use Practicals\Song;
 ````
 
 9. Update route to create song objects and pass them as:
