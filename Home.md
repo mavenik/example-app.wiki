@@ -12,3 +12,4 @@
 | [Class Assignment - PSR4](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-PSR4) | 1 commit pushed with `composer.json` and `Song.php` updated | |
 | [Class Assignment - Songs](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-Songs-page) | 1 commit pushed to Github with `/songs` read from `Song` objects | | 
 | [Class Assignment - Database Modeling](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-Database-modeling) | 1 commit pushed with database model and associated files | |
+| [Class Assignment - Displaying database records](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-Display-database-records) | 1 commit with updated routes where /songs is read from the database | |
