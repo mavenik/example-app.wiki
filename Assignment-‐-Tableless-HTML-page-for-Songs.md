@@ -12,6 +12,10 @@
         4. Album Name
         5. Duration
     4. Footer to display copyright, about, etc links
+3. Use the same layout with main content as a form that has
+    1. Input field to set Playlist Name
+    2. Dropdown to select from a list of songs. Defaults to none.
+    3. Save button link
 3. Push it to your repository (Total 1 commit)
 
 ### Prerequisites
