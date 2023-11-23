@@ -4,8 +4,13 @@
 
 2. Use HTML and CSS best practices to create a tableless layout with the following elements. Use CSS grid if required.
     1. Sidebar to display a list of saved playlists
-    2. Header to display some basic information of a playlist being played
-    3. Main content area to display a list of songs with information such as: Serial No, Song title, Artist Name, Album Name, Duration, etc
+    2. Header to display some basic information of a playlist being played with an "Add Playlist" button on the right
+    3. Main content area to display a list of songs in a tableless table with following headers and each row as song content
+        1. Serial No
+        2. Song title
+        3. Artist Name
+        4. Album Name
+        5. Duration
     4. Footer to display copyright, about, etc links
 3. Push it to your repository (Total 1 commit)
 
