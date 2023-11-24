@@ -12,7 +12,7 @@ Linux or macOS. Windows users can use Ubuntu via [WSL](https://learn.microsoft.c
 ## Laravel Setup
 *Required to learn this course*
 
-Execute the following on your Linux/MacOS terminal. [Official Laravel doc for reference](https://laravel.com/docs/10.x/installation#getting-started-on-linux) (do not scroll once the page is loaded)
+Execute the following on your Linux/MacOS terminal. [Official Laravel doc for reference](https://laravel.com/docs/10.x/installation#sail-on-linux) (do not scroll once the page is loaded)
 
 1. `docker context use default`
 2. `curl -s https://laravel.build/example-app | bash`
