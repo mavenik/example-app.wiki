@@ -14,3 +14,4 @@
 | [Class Assignment - Database Modeling](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-Database-modeling) | 1 commit pushed with database model and associated files | 10:00am on Wednesday, Nov 22 2023 |
 | [Class Assignment - Displaying database records](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-Display-database-records) | 1 commit with updated routes where /songs is read from the database | 10:00am on Wednesday, Nov 22 2023 |
 | [Assignment - Tableless HTML page for Songs](https://github.com/mavenik/example-app/wiki/Assignment-%E2%80%90-Tableless-HTML-page-for-Songs) | 1 commit pushed to Github with static page accessible at `/songs_static` | 10:00am on Thursday, Nov 23 2023 |
+| [Class Assignment - Blade Components](https://github.com/mavenik/example-app/wiki/Class-Assignment-%E2%80%90-Blade-Components) | ||
