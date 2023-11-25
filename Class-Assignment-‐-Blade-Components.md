@@ -47,7 +47,7 @@ git status
 
 3. Open `app/View/Components/Layouts/Main.php` and check `render()` function to find its Blade view
 4. Open Blade view for edit `resources/views/components/layouts/main.blade..php`
-5. Copy contents of `resources/views/songs_static.blade.php` into `resources/views/components/layouts/main.php`
+5. Copy contents of `resources/views/songs_static.blade.php` into `resources/views/components/layouts/main.blade.php`
 6. Open `resources/views/songs.blade.php` for edits. Replace its contents with the following:
 
 ````php
