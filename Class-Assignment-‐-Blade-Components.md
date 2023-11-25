@@ -27,6 +27,7 @@
 3. [Blade - Layouts](https://laravel.com/docs/10.x/blade#building-layouts)
     1. [Blade - Layouts using components](https://laravel.com/docs/10.x/blade#layouts-using-components)
     2. [Blade - Layout Inheritance](https://laravel.com/docs/10.x/blade#layouts-using-template-inheritance)
+    3. [Blade - Sections](https://laravel.com/docs/10.x/blade#defining-a-layout)
 4. [Blade - Stacks](https://laravel.com/docs/10.x/blade#stacks)
 
 ### Steps
@@ -53,6 +54,7 @@ git status
 <x-layouts.main>
 </x-layouts.main>
 ````
+7. Commit your changes
 
 #### Move styling of main layout to a CSS file
 1. Make a new directory for holding layout CSS
@@ -61,7 +63,7 @@ git status
 mkdir -p public/css/layouts
 ````
 
-2. Move contents of `<style>` tag from `resources/views/components/layouts/main.php` into a new file at `public/css/layouts/main.css`
+2. Move contents of `<style>` tag from `resources/views/components/layouts/main.blade.php` into a new file at `public/css/layouts/main.css`
 3. Remove `<style>` tag from `resources/views/components/layouts/main.php` and replace it with a `<link>` tag as
 
 ````php
@@ -69,6 +71,7 @@ mkdir -p public/css/layouts
 ````
 
 4. Test page on the browser. CSS should show up as before.
+5. Commit your changes.
 
 #### Customize title of `/songs` page
 1. Update the `<title>` tag of `resources/views/components/layouts/main.php` to
@@ -110,5 +113,37 @@ if($this->pageName){
 ````php
 <x-layouts.main pageName='All Songs'>
 ````
+6. Commit your changes
 
 #### Create a new component to render songs list
+1. Create a new component called `SongsList`
+2. Add a property called `$songs` for the component. Default it to an empty array. Initialize it in the constructor.
+3. Open `main.blade.php`, cut the code related to songs list, paste it in `songs-list.blade.php`
+4. `yield` content in `main.blade.php` as
+
+````php
+@yield('content')
+````
+5. Open `songs.blade.php` to render songs list in `content` section of the layout
+
+````php
+<x-layouts.main pageName="All Songs">
+
+@section('content')
+<x-songs-list :songs="$songs">
+</x-songs-list>
+@endsection
+
+</x-layouts.main>
+````
+
+6. Check if `/songs` page opens as usual
+7. Update `songs-list.blade.php` to render songs from database using a `@foreach` loop over `$songs`
+8. Commit your changes.
+
+#### Create a Playlist page
+1. Define a new route for `/playlists/{playlistId}`. Render a blank view called `playlist` and add its corresponding blade file as `playlist.blade.php`
+2. Pass all songs to this view for now
+3. Extend `layouts.main` as we did for songs
+4. Set page name to `Playlist - {{$playlistId}}` for now
+5. Commit your changes.
